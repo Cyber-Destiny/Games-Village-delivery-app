@@ -171,3 +171,7 @@ src/lib/db           schema (drizzle) — migrations live in /drizzle
 ```
 
 Useful commands: `npm run typecheck`, `npm run db:generate` (after editing the schema), `npm run db:migrate`.
+
+---
+
+Built by **Destiny Ajibade** · [github.com/Cyber-Destiny](https://github.com/Cyber-Destiny)
